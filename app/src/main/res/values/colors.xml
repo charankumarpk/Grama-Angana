@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Brand Colors -->
+    <color name="primary">#EF6C00</color>
+    <color name="primary_dark">#E65100</color>
+    <color name="primary_light">#FFB74D</color>
+    <color name="primary_surface">#FFE0B2</color>
+
+    <!-- Accent -->
+    <color name="accent">#FFA726</color>
+    <color name="accent_light">#FFF3E0</color>
+
+    <!-- Semantic Colors -->
+    <color name="status_free">#FB8C00</color>
+    <color name="status_booked">#D32F2F</color>
+    <color name="status_pending">#FFA000</color>
+
+    <!-- UI Colors -->
+    <color name="background">#FFF8F2</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_variant">#FFE8CC</color>
+
+    <!-- Text -->
+    <color name="text_primary">#2E2E2E</color>
+    <color name="text_secondary">#5F5F5F</color>
+    <color name="text_disabled">#BDBDBD</color>
+
+    <!-- Divider -->
+    <color name="divider">#E6E6E6</color>
+
+    <!-- Calendar -->
+    <color name="dot_booked">#E53935</color>
+    <color name="dot_pending">#FB8C00</color>
+    <color name="dot_free">#FFA726</color>
+
+    <color name="day_selected">#EF6C00</color>
+    <color name="day_today">#FFD8A8</color>
+
+    <!-- Progress -->
+    <color name="progress_track">#FFD8A8</color>
+    <color name="progress_fill">#FB8C00</color>
+
+</resources>
